@@ -90,6 +90,11 @@ export default function AdminLayout({ children }) {
           </Link>
         </nav>
 
+        <div className="sidebar-section-label">APPLICATION MOBILE</div>
+        <nav className="sidebar-nav">
+          <Link href="/admin/application-mobile" className={`sidebar-link ${isActive('/admin/application-mobile') ? 'active' : ''}`}>Application mobile</Link>
+        </nav>
+
         <div className="sidebar-section-label">EXERCICES</div>
 <nav className="sidebar-nav">
   <Link href="/admin/exercices" className={`sidebar-link ${isActive('/admin/exercices') ? 'active' : ''}`}>Exercices corrigés</Link>
