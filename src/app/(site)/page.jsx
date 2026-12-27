@@ -1,5 +1,6 @@
 import { apiServer } from '@/lib/api'
 import HeroSection from '@/components/sections/HeroSection'
+import TelechargerApp from '@/components/sections/TelechargerApp'
 import ProcessSteps from '@/components/sections/ProcessSteps'
 import BurkinaMap from '@/components/sections/BurkinaMap'
 import SearchDemo from '@/components/sections/SearchDemo'
@@ -18,6 +19,7 @@ export default async function HomePage() {
   return (
     <>
       <HeroSection />
+      <TelechargerApp />
       <ProcessSteps />
       <BurkinaMap />
       <SearchDemo />
